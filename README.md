@@ -1,0 +1,1 @@
+# LifeGuard-AI-Smart-Emergency-Disaster-Management-Assistant
